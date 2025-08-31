@@ -1,0 +1,156 @@
+<!-- FILE: index.html (نسخه نهایی با اصلاحات) --><!doctype html>
+
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>پاکلین — فروشگاه رسمی</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Varela+Round&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <div class="brand">
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 24 24'><circle cx='12' cy='12' r='11' fill='%2300a8ff'/><path d='M7 13c1.5-3 5-6 9-6' stroke='%23fff' stroke-width='1.5' fill='none'/></svg>" alt="پاکلین" class="logo">
+        <div>
+          <h1>پاکلین</h1>
+          <p class="slogan">محصولات پاکسازی حرفه‌ای — جهانی</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#products">محصولات</a>
+        <a href="#about">درباره ما</a>
+        <a href="#contact">تماس</a>
+        <button id="cartBtn" class="cart-btn">🛒 سبد (0)</button>
+      </nav>
+    </div>
+  </header>  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h2>شیشه پاک‌کن پاکلین — شفافیت بین‌المللی</h2>
+          <p>یک فرمول حرفه‌ای برای برق انداختن شیشه‌ها بدون لک و بدون رد. مناسب برای خانه، دفتر و استفاده صنعتی. <br> تحویل در سراسر کشور.</p>
+          <div class="cta-row">
+            <a href="#products" class="btn primary">مشاهده محصولات</a>
+            <a href="#about" class="btn ghost">بیشتر بدانید</a>
+          </div>
+          <ul class="features">
+            <li>حجم: 500 میلی‌لیتر</li>
+            <li>ارسال سراسری به تمام ایران</li>
+            <li>پشتیبانی بین‌المللی</li>
+          </ul>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1582719478250-4a88d6b2b3a4?q=80&w=600&auto=format&fit=crop&sat=-100" alt="شیشه پاک‌کن پاکلین" class="product-img" style="border-radius:20px;">
+        </div>
+      </div>
+    </section><section class="products container" id="products">
+  <h2>محصولات پاکلین</h2>
+  <div class="cards">
+    <!-- خرید تکی -->
+    <div class="product-card">
+      <div class="badge">خرید تکی</div>
+      <h3>شیشه پاک‌کن پاکلین</h3>
+      <p class="desc">قیمت ویژه برای خرید تکی</p>
+      <div class="prices">
+        <div class="price-single">
+          <small>قیمت تکی</small>
+          <div class="amount">۶۰,۰۰۰ <span class="toman">تومان</span></div>
+        </div>
+      </div>
+      <div class="buy-row">
+        <div class="qty">
+          <button class="qty-btn" onclick="decQty('single')">−</button>
+          <input type="number" id="qtySingle" min="1" value="1">
+          <button class="qty-btn" onclick="incQty('single')">+</button>
+        </div>
+        <div class="actions">
+          <button class="btn primary" onclick="addToCart('single')">افزودن به سبد</button>
+          <button class="btn outline" onclick="buyNow('single')">خرید سریع</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- خرید عمده -->
+    <div class="product-card">
+      <div class="badge">خرید عمده</div>
+      <h3>شیشه پاک‌کن پاکلین (عمده)</h3>
+      <p class="desc">قیمت ویژه برای سفارش عمده</p>
+      <div class="prices">
+        <div class="price-bulk">
+          <small>قیمت عمده</small>
+          <div class="amount amount-bulk">۴۹,۸۰۰ <span class="toman">تومان</span></div>
+        </div>
+      </div>
+      <div class="buy-row">
+        <div class="qty">
+          <button class="qty-btn" onclick="decQty('bulk')">−</button>
+          <input type="number" id="qtyBulk" min="1" value="1">
+          <button class="qty-btn" onclick="incQty('bulk')">+</button>
+        </div>
+        <div class="actions">
+          <button class="btn primary" onclick="addToCart('bulk')">افزودن به سبد</button>
+          <button class="btn outline" onclick="buyNow('bulk')">خرید سریع</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container">
+    <h2>درباره پاکلین</h2>
+    <p>پاکلین برندی است که از ترکیب علم و تجربه تولید محصولات پاک‌کننده باکیفیت تلاش می‌کند تا استانداردهای جهانی را رعایت کند. ماموریت ما ارائه محصولات مطمئن و دوست‌دار محیط زیست است.</p>
+  </div>
+</section>
+
+<section class="why container">
+  <h3>چرا پاکلین؟</h3>
+  <div class="cards">
+    <div class="info-card">
+      <h4>کیفیت جهانی</h4>
+      <p>ترکیب مواد با استانداردهای بین‌المللی و کنترل کیفیت دقیق.</p>
+    </div>
+    <div class="info-card">
+      <h4>پشتیبانی حرفه‌ای</h4>
+      <p>گارانتی بازگشت وجه و پشتیبانی پاسخگو.</p>
+    </div>
+    <div class="info-card">
+      <h4>ارسال سریع</h4>
+      <p>سیستم لجستیک هوشمند برای سرعت در ارسال سفارش‌ها.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container contact-grid">
+    <div>
+      <h3>تماس با ما</h3>
+      <p>ایمیل: info@pakleen.com</p>
+      <p>واتساپ: +98 938 236 4249</p>
+      <p>آدرس: ایران، خراسان رضوی، نیشابور</p>
+    </div>
+    <form class="contact-form" onsubmit="event.preventDefault(); alert('پیام ارسال شد — در آینده نزدیک پاسخ می‌دهیم');">
+      <input type="text" placeholder="نام و نام خانوادگی" required>
+      <input type="email" placeholder="ایمیل" required>
+      <textarea placeholder="پیام شما" required></textarea>
+      <button class="btn primary" type="submit">ارسال پیام</button>
+    </form>
+  </div>
+</section>
+
+  </main>  <footer>
+    <div class="container footer-grid">
+      <div>
+        <h4>پاکلین</h4>
+        <p>کپی‌رایت © ۲۰۲۵ پاکلین — تمامی حقوق محفوظ است.</p>
+      </div>
+      <div>
+        <p>نماد اعتماد — پرداخت امن — پشتیبانی ۲۴/۷</p>
+      </div>
+    </div>
+  </footer>  <div id="toast" class="toast">به سبد اضافه شد</div>  <script src="script.js"></script></body>
+</html>
